@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+</head>
+<body>
+  <h1>
+    Hello, World!
+  </h1>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Fair Lucky Draw</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>🎉 Fair Lucky Draw</h2>
+
+<p><b>Entry:</b> ₦500</p>
+<p><b>Prize:</b> ₦5000</p>
+<p><b>Slots Left:</b> <span id="slots">10</span></p>
+
+<h3>Payment</h3>
+<p>
+Opay<br>
+Name: Mustapha Ibrahim<br>
+Account: 8030764017
+</p>
+
+<h3>Join</h3>
+<input id="name" placeholder="Your Name">
+<button onclick="join()">Join</button>
+
+<h3>Participants</h3>
+<ul id="list"></ul>
+
+<button onclick="drawWinner()">🎲 Draw Winner</button>
+<p id="winner"></p>
+
+<script src="script.js"></script>
+</body>
+</html>
